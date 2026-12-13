@@ -99,7 +99,7 @@ macOS, `/etc/machine-id` on Linux. Group by that when a name has drifted on you 
 ## Install
 
 ```bash
-paseo plugin add tenex-hq/paseo-otel-tag
+paseo plugin add bissig-grasso/paseo-otel-tag
 ```
 
 The manifest ID is `paseo-otel-project-tag`, which is the name to pass to
